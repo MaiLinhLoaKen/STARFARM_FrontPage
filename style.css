@@ -98,3 +98,14 @@ html { scroll-behavior: smooth; }
 @media (max-width: 700px) {
   .about { padding: 40px 16px; }
 }
+
+/* Full-screen banner */
+.banner {
+  height: auto;
+  min-height: calc(100vh - 107 * var(--u));
+  min-height: calc(100svh - 107 * var(--u));
+  padding: 60px 16px 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
