@@ -24,7 +24,7 @@ document.querySelectorAll(".pic").forEach((a) => {
   document.head.insertAdjacentHTML("beforeend", `<style>
     .nav .search { margin-left: auto; }
     .share-btn { margin-left: max(16px, calc(40 * var(--u))); background: none; border: 0; cursor: pointer; line-height: 0; color: #000; }
-    .share-btn svg { width: max(22px, calc(32 * var(--u))); height: max(22px, calc(32 * var(--u))); fill: none; stroke: currentColor; stroke-width: 2; }
+    .share-btn svg { width: max(20px, calc(32 * var(--u))); height: max(20px, calc(32 * var(--u))); fill: none; stroke: currentColor; stroke-width: 2; }
     .share-box { margin: auto; border: 0; border-radius: 12px; padding: 24px; width: min(300px, 90vw); text-align: center; font-family: inherit; }
     .share-box::backdrop { background: rgba(0,0,0,.6); }
     .share-qr { width: 200px; margin: 16px auto; min-height: 200px; }
