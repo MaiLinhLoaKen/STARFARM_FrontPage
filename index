@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#"><img src="../StoryMap_Photo/logo.png" alt="Logo" onerror="this.replaceWith('YOUR LOGO')"></a>
+  <nav>
+    <a href="#">Animals</a><a href="#">History &amp; Culture</a><a href="#">Travel</a><a href="#">Health</a><a href="#">Science &amp; Nature</a><a href="#">Shows</a><a href="#">More</a>
+  </nav>
+  <a class="search" href="#" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="8"/><path d="M16 16l6 6"/></svg></a>
+  <a class="login" href="#">Log In</a>
+  <a class="subscribe" href="#">Subscribe</a>
+</header>
+<section class="banner">
+  <p class="tag">Animals</p>
+  <h1>Animal Pictures and<br>Facts</h1>
+  <p>Explore the animal kingdom through pictures, videos, facts, and more from our<br>animal profiles on fish, birds, reptiles, mammals, amphibians, and invertebrates.</p>
+  <a class="down" href="#stories" aria-label="Scroll down"></a>
+</section>
+<main class="grid" id="stories">
+  <article class="hero">
+    <a class="pic" data-id="hero"><img alt="Marine biologist holding a camera"></a>
+    <div class="hero-text">
+      <p class="kicker"><b>Environment</b> Ask an expert anything</p>
+      <h1>The Ocean Secrets Keeping a<br>Marine Biologist Up at Night</h1>
+    </div>
+  </article>
+
+  <article class="card side">
+    <a class="pic" data-id="dang"><img alt="Polar bear resting on ice"></a>
+    <p class="label">
+      <svg viewBox="0 0 20 24" aria-label="Subscriber story"><path d="M5 9V7a5 5 0 0 1 10 0v2M2 9h16v13H2zM10 13v5"/></svg>
+      Animals
+    </p>
+    <h2>Why Polar Bears Are<br>Hunting Reindeer Now</h2>
+  </article>
+
+  <article class="card">
+    <a class="pic" data-id="youtube"><img alt="Researchers on a coastal hillside"></a>
+    <p class="label">Environment</p>
+    <h2>California’s Most Scenic<br>Drive Is Sliding Into the<br>Sea</h2>
+  </article>
+
+  <article class="card">
+    <a class="pic video" data-id="farm"><img alt="Aerial view of farmland"></a>
+    <p class="paid">Paid content</p>
+    <h2>From Farm to Future</h2>
+  </article>
+
+  <article class="card">
+    <a class="pic video" data-id="coffee"><img alt="Hands picking coffee cherries"></a>
+    <p class="paid">Paid content</p>
+    <h2>Brewing Resilience</h2>
+  </article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
