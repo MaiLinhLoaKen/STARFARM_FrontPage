@@ -6,7 +6,7 @@ const items = {
   storymap2: { image: "/STARFARM_FrontPage/WebGIS_FrontPage_Photos/AZHE5901.JPG", link: "https://arcg.is/1Tbreb1" },
   storymap3: { image: "PhotoGoesHere", link: "StoryMapLinkGoesHere" },
   youtube:  { image: "/STARFARM_FrontPage/WebGIS_FrontPage_Photos/DSC09621.JPG",  link: "https://youtube.com/@chungmotkhunghinh?si=dyMaKdHI7jX7K_No" },
-  dashboard:   { image: "/STARFARM_FrontPage/WebGIS_FrontPage_Photos/Screenshot 2026-12-17 224956.png",   link: "https://dashboard-star-farm.vercel.app/" },
+  dashboard:   { image: "/STARFARM_FrontPage/WebGIS_FrontPage_Photos/TranNgocSan.jpg",   link: "https://dashboard-star-farm.vercel.app/" },
 
 };
 
