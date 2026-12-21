@@ -76,8 +76,8 @@ html { scroll-behavior: smooth; }
 .banner { position: relative; height: calc(1313 * var(--u)); color: #fff; text-align: center; padding-top: calc(472 * var(--u)); background: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.25)), url("/STARFARM_FrontPage/WebGIS_FrontPage_Photos/big painting.png") center / cover #000; }
 .tag { text-transform: uppercase; font-weight: 700; font-size: calc(26 * var(--u)); letter-spacing: .2em; }
 .tag::before, .tag::after { content: ""; display: inline-block; vertical-align: middle; width: calc(5 * var(--u)); height: calc(21 * var(--u)); background: var(--yellow); margin: 0 calc(30 * var(--u)); }
-.banner h1 { text-transform: uppercase; letter-spacing: .05em; font-size: calc(77 * var(--u)); line-height: calc(84 * var(--u)); margin: calc(42 * var(--u)) 0 calc(31 * var(--u)); }
-.banner h1 + p { font-size: calc(29 * var(--u)); line-height: calc(41 * var(--u)); }
+.banner h1 { text-transform: uppercase; letter-spacing: .05em; font-size: calc(99 * var(--u)); line-height: calc(84 * var(--u)); margin: calc(42 * var(--u)) 0 calc(31 * var(--u)); }
+.banner h1 + p { font-size: calc(35 * var(--u)); line-height: calc(41 * var(--u)); }
 .down { position: absolute; left: 50%; bottom: calc(70 * var(--u)); width: calc(40 * var(--u)); height: calc(40 * var(--u)); border: solid #fff; border-width: 0 calc(4 * var(--u)) calc(4 * var(--u)) 0; transform: translateX(-50%) rotate(45deg); }
 
 @media (max-width: 700px) {
